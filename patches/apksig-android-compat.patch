@@ -1,0 +1,11 @@
+--- a/src/main/java/com/android/apksig/internal/apk/ApkSigningBlockUtils.java
++++ b/src/main/java/com/android/apksig/internal/apk/ApkSigningBlockUtils.java
+@@ -246,6 +246,8 @@
+         String keyAlgorithm = publicKey.getAlgorithm();
+         switch (keyAlgorithm) {
+             case "ML-DSA":
++            case "ML-DSA-65":
++            case "ML-DSA-87":
+             case OID_ML_DSA_65:
+             case OID_ML_DSA_87:
+                 return true;

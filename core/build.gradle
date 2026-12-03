@@ -1,0 +1,29 @@
+plugins { id 'java-library' }
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+dependencies {
+    implementation project(':upstream')
+    implementation 'org.bouncycastle:bcprov-jdk15to18:1.87'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.14.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.14.2'
+}
+tasks.register('verifyCryptoDependency') {
+    inputs.files(configurations.compileClasspath)
+    doLast {
+        def jar = configurations.compileClasspath.files.find { it.name == 'bcprov-jdk15to18-1.87.jar' }
+        if (jar == null) throw new GradleException('Pinned Bouncy Castle artifact is missing')
+        def digest = java.security.MessageDigest.getInstance('SHA-256').digest(jar.bytes).encodeHex().toString()
+        if (digest != '0f1ae1e90adbdf1804f53c5bd3b5e43085ae367c0bd82f1035911a810d9e796d') {
+            throw new GradleException('Bouncy Castle artifact SHA-256 mismatch')
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn tasks.named('verifyCryptoDependency') }
+tasks.named('test') {
+    useJUnitPlatform()
+    dependsOn rootProject.tasks.named('verifyProvenance')
+    systemProperty 'quantify.fixtures', rootProject.file('fixtures').absolutePath
+    testLogging { events 'passed', 'skipped', 'failed' }
+}

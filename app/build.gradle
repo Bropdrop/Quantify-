@@ -1,0 +1,32 @@
+plugins { id 'com.android.application' version '9.5.3' }
+
+android {
+    namespace = 'ca.quantify.android'
+    compileSdk = 37
+    defaultConfig {
+        applicationId = 'ca.quantify.android'
+        minSdk = 34
+        targetSdk = 37
+        versionCode = 1
+        versionName = '0.1.0-alpha.1'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    sourceSets {
+        androidTest.assets.srcDirs = [rootProject.file('fixtures')]
+    }
+    packaging {
+        resources.excludes += ['META-INF/versions/**', 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA']
+    }
+    buildTypes {
+        release { minifyEnabled = false }
+    }
+}
+dependencies {
+    implementation project(':core')
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+}

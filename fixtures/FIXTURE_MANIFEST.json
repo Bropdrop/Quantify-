@@ -1,0 +1,278 @@
+{
+  "upstream_commit": "083507e4e70f21f3805889e7753874345a43e6fc",
+  "files": [
+    {
+      "name": "mldsa-65-conscrypt.x509.pem",
+      "size": 7428,
+      "git_blob_sha1": "c8714022e2a94fd857d45991f23a5ae791cf0202",
+      "sha256": "1651b10d575a31ecafbf6494bad43471cb68f984bf9ef773dc145a82f2505d84",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/mldsa-65-conscrypt.x509.pem?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/mldsa-65-conscrypt.x509.pem"
+    },
+    {
+      "name": "mldsa-87-conscrypt.x509.pem",
+      "size": 10081,
+      "git_blob_sha1": "c33cc85d140bdfa4810e4c3e406927fa7524592f",
+      "sha256": "4bba4a48b53e5740a957fce5f5f5685966f4379c0fde963952b795a4142f268e",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/mldsa-87-conscrypt.x509.pem?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/mldsa-87-conscrypt.x509.pem"
+    },
+    {
+      "name": "v32-diff-caps-in-lineage-v3-rsa-2048.apk",
+      "size": 33183,
+      "git_blob_sha1": "94af9d7be37426f4cbecf34d5ce3e6de371681aa",
+      "sha256": "9f16eecbe7f14bc756c0f8b58e934274279665e7e8b4145232d59f8e627459e3",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-diff-caps-in-lineage-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-diff-caps-in-lineage-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridSignersDifferentCapabilitiesInLineage_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_SIG_LINEAGE_MISMATCH_IN_CAPABILITIES"
+        ]
+      }
+    },
+    {
+      "name": "v32-diff-num-sigs-in-lineage-v3-rsa-2048.apk",
+      "size": 37279,
+      "git_blob_sha1": "d0b10939f87a45a3caf6e1ebd348968c155bde34",
+      "sha256": "a51a8b4539bb1be9150013f618cb432120df3a902a9b0b1b6e550ca1c09f6cbe",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-diff-num-sigs-in-lineage-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-diff-num-sigs-in-lineage-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridSignersDifferentNumberOfSignersInLineage_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_SIG_LINEAGE_MISMATCH_NUMBER_OF_CERTS"
+        ]
+      }
+    },
+    {
+      "name": "v32-diff-sigs-in-lineage-v3-rsa-2048.apk",
+      "size": 33183,
+      "git_blob_sha1": "9fc9db6499fc338603957c8a8a2d9791bfa3cfea",
+      "sha256": "9a1577311f53dc1bdeeef6af29311b973ba017d2a656b1418e6f8bac84be3d51",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-diff-sigs-in-lineage-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-diff-sigs-in-lineage-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridSignersDifferentSignersInLineage_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_SIG_LINEAGE_MISMATCH_IN_HISTORY"
+        ]
+      }
+    },
+    {
+      "name": "v32-diff-target-sdk-range-v3-rsa-2048.apk",
+      "size": 33183,
+      "git_blob_sha1": "0b3d954bd7dd4aabe45d030ff54c38f8c302a855",
+      "sha256": "8670e471dd71d1180ee9a9b0d2f19c1eafe50cab8fa13998978bb7ab7eb4ce3e",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-diff-target-sdk-range-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-diff-target-sdk-range-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridSignersTargetDifferentSdkRanges_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_SIG_INCONSISTENT_SDK_TARGETING"
+        ]
+      }
+    },
+    {
+      "name": "v32-min-max-tgt-above-platform-max-mismatch-v3-rsa-2048.apk",
+      "size": 33183,
+      "git_blob_sha1": "23ca5f820f589c32b05a05d1affbf127fb9e0fa5",
+      "sha256": "e4495c67c8394afdeae3584e573be6bc43bb57d77c37f7d2e7d2694183c447e0",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-max-mismatch-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-max-mismatch-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_v32MismatchMaxSdkTargetInHybridBlock_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_SIG_INCONSISTENT_SDK_TARGETING"
+        ]
+      }
+    },
+    {
+      "name": "v32-min-max-tgt-above-platform-v31-v3-max-attr-mismatch.apk",
+      "size": 41375,
+      "git_blob_sha1": "045c07257986943d4b2576ff093c261615838675",
+      "sha256": "361eb0d9910dd0a89f89719dd196889489e9472abc0b19dc3418ae834c451c29",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-max-attr-mismatch.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-max-attr-mismatch.apk",
+      "upstream_test": {
+        "test": "verifyV32_v32MismatchMaxSdkAttributeInV31Block_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_HYBRID_MAX_SDK_MISMATCH"
+        ]
+      }
+    },
+    {
+      "name": "v32-min-max-tgt-above-platform-v31-v3-min-attr-mismatch.apk",
+      "size": 41375,
+      "git_blob_sha1": "2955605d38b0bcf487f8fb7b3499f873ac5a369e",
+      "sha256": "5ebf65e0036cb6e0926531500c4a07179b7d16a09355b0fc07b379104b720ab8",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-min-attr-mismatch.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-min-attr-mismatch.apk",
+      "upstream_test": {
+        "test": "verifyV32_v32MismatchMinSdkAttributeInV31Block_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_HYBRID_MIN_SDK_MISMATCH"
+        ]
+      }
+    },
+    {
+      "name": "v32-min-max-tgt-above-platform-v31-v3-min-attr-missing.apk",
+      "size": 41375,
+      "git_blob_sha1": "5cb73b54a0a4c0c13b520025e2466d3f02670ed7",
+      "sha256": "bec7e6a048fd84eff6581aa31cdcb7ba9886fe412c9ad155732d7a2d068a24d8",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-min-attr-missing.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-min-max-tgt-above-platform-v31-v3-min-attr-missing.apk",
+      "upstream_test": {
+        "test": "verifyV32_v32MissingMinSdkAttributeInV31BlockMaxAttrPresent_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_HYBRID_MAX_WITHOUT_MIN_SDK_ATTR"
+        ]
+      }
+    },
+    {
+      "name": "v32-mldsa-only-hybrid-sig-v3-rsa-2048.apk",
+      "size": 16799,
+      "git_blob_sha1": "894b031fd3763760997505aad8f5845e52029e86",
+      "sha256": "e1ebd4249fba288f5a84b0cf19f2fab53ed68130ea8f3252c1d90107f6ce5bcd",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-mldsa-only-hybrid-sig-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-mldsa-only-hybrid-sig-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridBlockOnlyOneSigner_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_MISSING_DUAL_SIGNERS"
+        ]
+      }
+    },
+    {
+      "name": "v32-mldsa-rsa-2048_2-v3-rsa-2048-min-max-strip-attr-valid.apk",
+      "size": 33183,
+      "git_blob_sha1": "eda72a59b2cf4fbdfcfa9d8b7f4d97a93e1766fe",
+      "sha256": "ad20713b679feed98e3c6a04f268ad3b302ee061afea085bdcc0fe81f4b29483",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-mldsa-rsa-2048_2-v3-rsa-2048-min-max-strip-attr-valid.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-mldsa-rsa-2048_2-v3-rsa-2048-min-max-strip-attr-valid.apk",
+      "upstream_test": {
+        "test": "verifyV32_v32MinMaxSdkAttributeInV31BlockValid_succeeds",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "VERIFIED"
+        ]
+      }
+    },
+    {
+      "name": "v32-rsa-2048_2-mldsa-tgt-36-v3-rsa-2048.apk",
+      "size": 33183,
+      "git_blob_sha1": "733a9f51d794c70184c996397a02be30e1c3f276",
+      "sha256": "2a7b48ef9bc5554cd55793ddd13f3e4c237ce13c8679d83daf03269f9cf45699",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-rsa-2048_2-mldsa-tgt-36-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-rsa-2048_2-mldsa-tgt-36-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_originalSignerAndHybridBlock_verifies",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "VERIFIED"
+        ]
+      }
+    },
+    {
+      "name": "v32-rsa-2048_3-mldsa-v31-rsa-2048_2-v3-rsa-2048.apk",
+      "size": 41375,
+      "git_blob_sha1": "e484d6634a0217f53540bf7166f1c570170bbf73",
+      "sha256": "bdc086995d8a93d9edf623bfb9353618464728e03e3a18b7198ebc587f5e9f90",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-rsa-2048_3-mldsa-v31-rsa-2048_2-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-rsa-2048_3-mldsa-v31-rsa-2048_2-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verify32_v3OriginalV31RotatedV32Hybrid_verifies",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "VERIFIED"
+        ]
+      }
+    },
+    {
+      "name": "v32-sig-stripped-v3-rsa-2048.apk",
+      "size": 12703,
+      "git_blob_sha1": "88813d39a8e37b350f9298ed504e95626224250c",
+      "sha256": "f6c529aebc6fb777334b59717f710ff1f1b998462605ee839994eb9f982c4c03",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-sig-stripped-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-sig-stripped-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_V3OriginalV32HybridBlockStripped_fails",
+        "upstream_annotation_ignored": false,
+        "expected": [
+          "V32_BLOCK_MISSING"
+        ]
+      }
+    },
+    {
+      "name": "v32-sig-stripped-v31-rsa-2048_2-v3-rsa-2048.apk",
+      "size": 16799,
+      "git_blob_sha1": "81e84ebf9e45fe73941d9a7e705fc3914d64d929",
+      "sha256": "5ab03911833facec73220ea1b0131f1083d4de7686c9be9b2ac2412bc133f172",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-sig-stripped-v31-rsa-2048_2-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-sig-stripped-v31-rsa-2048_2-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_V3OriginalV31RotatedV32HybridBlockStripped_fails",
+        "upstream_annotation_ignored": false,
+        "expected": [
+          "V32_BLOCK_MISSING"
+        ]
+      }
+    },
+    {
+      "name": "v32-two-classical-sigs-v3-rsa-2048.apk",
+      "size": 20895,
+      "git_blob_sha1": "81b2dbbe37aeda2c03004348a4cea38eb0824aef",
+      "sha256": "3cd610520ccdb0ccdda882d651cf4015eac1f0f981e9edd3202efdf7b2d99176",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-two-classical-sigs-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-two-classical-sigs-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridBlockTwoClassicalSigners_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_INCORRECT_ALGORITHM_PAIR"
+        ]
+      }
+    },
+    {
+      "name": "v32-two-pqc-sigs-v3-rsa-2048.apk",
+      "size": 49567,
+      "git_blob_sha1": "f6d4e71240e5d99e435efad83e401fe8c3b9b978",
+      "sha256": "7ab4ca6018d3c4876f0cb3fba8ee03f625fc07b3462f21628c6a2b72b44e07a4",
+      "source_url": "https://android.googlesource.com/platform/tools/apksig/+/083507e4e70f21f3805889e7753874345a43e6fc/src/test/resources/com/android/apksig/v32-two-pqc-sigs-v3-rsa-2048.apk?format=TEXT",
+      "release_source_url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/src/test/resources/com/android/apksig/v32-two-pqc-sigs-v3-rsa-2048.apk",
+      "upstream_test": {
+        "test": "verifyV32_hybridBlockTwoPqcSigners_fails",
+        "upstream_annotation_ignored": true,
+        "expected": [
+          "V32_INCORRECT_ALGORITHM_PAIR"
+        ]
+      }
+    },
+    {
+      "name": "golden-aligned-v3-out.apk",
+      "size": 12666,
+      "sha256": "6e606307a39c826330db293a63c677566265d593bcb9b5c6fa58b34f86102668",
+      "source": "AOSP apksig classical fixture"
+    },
+    {
+      "name": "empty-unsigned.apk",
+      "size": 22,
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "source": "Generated empty ZIP; invalid APK"
+    }
+  ],
+  "same_blobs_verified_against": {
+    "tag": "android-17.0.0_r1",
+    "commit": "179f60df00d242f6bb22acf828b0884eac2d5f72",
+    "checked_by": "Git blob SHA-1 from official release resource listing, matched to downloaded bytes"
+  }
+}

@@ -1,0 +1,19 @@
+plugins {
+    id 'base'
+}
+
+tasks.register('verifyProvenance', Exec) {
+    commandLine 'python3', 'scripts/prepare_upstream.py', '--check'
+}
+
+tasks.register('prepareUpstream', Exec) {
+    inputs.files(fileTree('vendor/apksig'), fileTree('patches'), file('scripts/prepare_upstream.py'))
+    outputs.dir(layout.buildDirectory.dir('upstream'))
+    commandLine 'python3', 'scripts/prepare_upstream.py'
+}
+
+tasks.named('wrapper') {
+    gradleVersion = '9.9.3'
+    distributionType = Wrapper.DistributionType.BIN
+    distributionSha256Sum = '4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b'
+}
