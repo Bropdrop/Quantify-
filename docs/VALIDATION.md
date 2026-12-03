@@ -21,7 +21,7 @@ reports as artifacts attached to the exact tested commit.
 
 ## Android validation
 
-Twelve instrumented tests are included for an actual Android 14 runtime. CI
+Thirteen instrumented tests are included for an actual Android 14 runtime. CI
 builds the debug app and test APKs, then runs the tests on an API 34 emulator.
 The presence of a workflow or test definition is not proof of execution. Consult
 the matching Actions run and Android evidence artifact for its result.

@@ -6,7 +6,10 @@ import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertTrue;
 
 import android.content.Context;
+import android.view.ViewGroup;
 
+import androidx.lifecycle.Lifecycle;
+import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 
@@ -92,6 +95,20 @@ public final class VerifierDeviceTest {
         }
         assertTrue("Cannot remove private test directory",
                 !snapshotDirectory.exists() || snapshotDirectory.delete());
+    }
+
+    @Test(timeout = 60_000L)
+    public void mainActivityLaunchesAndResumesWithContent() {
+        try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
+            assertEquals(Lifecycle.State.RESUMED, scenario.getState());
+            scenario.onActivity(activity -> {
+                assertNotNull("Launched activity must exist", activity);
+                assertFalse("Launched activity must not be finishing", activity.isFinishing());
+                ViewGroup content = activity.findViewById(android.R.id.content);
+                assertNotNull("Activity content root must exist", content);
+                assertTrue("Quantify must attach its UI", content.getChildCount() > 0);
+            });
+        }
     }
 
     @Test(timeout = 60_000L)
