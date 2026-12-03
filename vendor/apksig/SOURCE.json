@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "project": "Android Open Source Project apksig",
+  "repository_url": "https://android.googlesource.com/platform/tools/apksig",
+  "commit": "179f60df00d242f6bb22acf828b0884eac2d5f72",
+  "release_tag": "android-17.0.0_r1",
+  "retrieved_at_utc": "2026-12-03T14:53:20.833046+00:00",
+  "source_archive": {
+    "path": "upstream-main-java.tar.gz",
+    "url": "https://android.googlesource.com/platform/tools/apksig/+archive/179f60df00d242f6bb22acf828b0884eac2d5f72/src/main/java.tar.gz",
+    "bytes": 254233,
+    "sha256": "720158f646ec10d0f30abe2abcf78a3c841bb10140ef164f43ee15f3eba0dbd1"
+  },
+  "upstream_files": [
+    {
+      "path": "LICENSE",
+      "url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/LICENSE?format=TEXT",
+      "status": "saved",
+      "bytes": 11873,
+      "sha256": "39961513f07c54e796b0fec574e8d64c75e1f0f83736061f114b6f6be1d91e6b"
+    },
+    {
+      "path": "NOTICE",
+      "url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/NOTICE?format=TEXT",
+      "status": "not_present",
+      "http_status": 404
+    },
+    {
+      "path": "Android.bp",
+      "url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/Android.bp?format=TEXT",
+      "status": "saved",
+      "bytes": 5010,
+      "sha256": "22f86ab11f2470d9e34861f7273dd92c0ba4e9b914710a71c22dc374ebbac2fb"
+    },
+    {
+      "path": "build.gradle",
+      "url": "https://android.googlesource.com/platform/tools/apksig/+/179f60df00d242f6bb22acf828b0884eac2d5f72/build.gradle?format=TEXT",
+      "status": "saved",
+      "bytes": 1496,
+      "sha256": "22ffe68c0aa9883adc749510351c2f2b6e89c289934cbfa0ae8f4efc002fa0a4"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "src/main/java/com/android/apksig/ApkSigOptions.java",
+      "bytes": 2476,
+      "sha256": "2fd8796fbe8aedfc0375b44dc97b737992c79f7e7a3667806fbf648ebf3dd778"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/ApkSigner.java",
+      "bytes": 93308,
+      "sha256": "521ada57c4395b3b253a667db4594d952dc68207cfffec5b55f8c6e14d5381b1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/ApkSignerEngine.java",
+      "bytes": 25151,
+      "sha256": "ead47dd29dcc4d7c34923729f25a088f6049c06baaf29c09d6bf3617b096bab8"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/ApkVerificationIssue.java",
+      "bytes": 8090,
+      "sha256": "5ca633131d12e7f2f1f4aab9a704a3d21e1ebbc04bf80daa18f8bee41a4aa917"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/ApkVerifier.java",
+      "bytes": 186604,
+      "sha256": "5b160d05fce37ce3a76ab330057e3a250f77d2293d1080938aa9a67fbd13d428"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/Constants.java",
+      "bytes": 2999,
+      "sha256": "e632c91f80f94d913d55a7b2978fad5a8658e89339e0fbcaac8e82e6f933d927"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/DefaultApkSignerEngine.java",
+      "bytes": 122494,
+      "sha256": "b7b0891bd5345c7038c8959abaf0b106a9b1df31fb1c4b449bd96b026e088192"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/Hints.java",
+      "bytes": 4525,
+      "sha256": "672c4e11cae41d9d00438886abcf68efa4c6007abd908c89ee4ed271a271261f"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/JcaSignerEngine.java",
+      "bytes": 2307,
+      "sha256": "c0876f14254b6c5688d851d01a1d69c6a2448399e9be594d06beba81c3c71eb2"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/KeyConfig.java",
+      "bytes": 2077,
+      "sha256": "ed2c79958f227c9c6d71fb6585456396dafaf65a39691c2c220686b6c262f5df"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/SignerEngine.java",
+      "bytes": 1238,
+      "sha256": "bbcaf6ef7e65450676bb4b40e30467d219ca57171affcfaae37bb441783278cc"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/SignerEngineFactory.java",
+      "bytes": 2757,
+      "sha256": "a51ae65050be7b34e027f11132b1362d7ade1a242e0d12fe3a3f329f1a23035a"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/SigningCertificateLineage.java",
+      "bytes": 60868,
+      "sha256": "6c08d5d87f9af7baab2ef8db39c62757b19984a65e06342340ef2e1e336858e4"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/SourceStampVerifier.java",
+      "bytes": 45529,
+      "sha256": "5a95917547fa6eb009bb93bf9634eda321b733b284a6c50bd8567f1713d77373"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/ApkFormatException.java",
+      "bytes": 1267,
+      "sha256": "034fc57671d311a15fd8f16db6aef7a4cf51733be436e25a2aea9b851a4a1886"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/ApkSigningBlockNotFoundException.java",
+      "bytes": 1053,
+      "sha256": "1ea23a11d0d045b2d22f12041590a75bc45001c70d713b87de377572210052e7"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/ApkUtils.java",
+      "bytes": 33414,
+      "sha256": "29dc715efde366560bd467ae3dfef5591513a3c466a1d9eebf8cdedacca55222"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/ApkUtilsLite.java",
+      "bytes": 6980,
+      "sha256": "a490dd41a31f7f98a5c1fd1c975a2b25d2f6ed313ffadbf0174a9e4d998e4ea7"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/CodenameMinSdkVersionException.java",
+      "bytes": 1479,
+      "sha256": "e92ca79e70bab71f245ca0143141e8b9c9ffa087572c97836630872449551663"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/apk/MinSdkVersionException.java",
+      "bytes": 1289,
+      "sha256": "25735e09dc95f166921ab581881902aa41f39ec9a74611bd20e2f4f1b8955f2d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/AndroidBinXmlParser.java",
+      "bytes": 35260,
+      "sha256": "d43e096b3831bd3cfac94204bf1ed4e6f1371ae28d2b869b20837af6680d872b"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ApkSigResult.java",
+      "bytes": 3169,
+      "sha256": "3739a8a1c6da0783ea03dc995e1eb973b05e3a870ba811d43c5578ba6be9fb02"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ApkSignerInfo.java",
+      "bytes": 3357,
+      "sha256": "7b427f91ede33df06bcbe679378ee8d0ebc29b0d773d6f62aa63310ec7bcb19d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ApkSigningBlockUtils.java",
+      "bytes": 69502,
+      "sha256": "60af1365fb11d9f2b971380bb7e21c864f6b35a4a4671af1b670b4e4bbea1d5e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ApkSigningBlockUtilsLite.java",
+      "bytes": 17883,
+      "sha256": "84310b7d41cefa613e830e1ac609211035a056f0d617ff729d6a60083d685fb6"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ApkSupportedSignature.java",
+      "bytes": 1148,
+      "sha256": "8a41d77cafdd2409094b3b55579248ebdcbf9feff9c5f4b4bd55303873c57ecf"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/ContentDigestAlgorithm.java",
+      "bytes": 2045,
+      "sha256": "561b69d647bd304c1ed11c3b1cddafdf22b8ca8e3e7c22d0b63b7bcf6766aeed"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/NoApkSupportedSignaturesException.java",
+      "bytes": 958,
+      "sha256": "548241b9553d4a2c5ce4f5096d3c3bc133f2a5419b77aab0d11b0d1f6575be02"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/SignatureAlgorithm.java",
+      "bytes": 8185,
+      "sha256": "e933635a07c43754673ef461120c9a98090cdc29ec5d8eb4768e2429a920b678"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/SignatureInfo.java",
+      "bytes": 1816,
+      "sha256": "d4546a1ec466b8d5a1d12811fd2cead56caca338b49d85010ea29be7872eb99c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/SignatureNotFoundException.java",
+      "bytes": 1026,
+      "sha256": "76488f0f1e8414e3341fb30abf09b394ecbb1403529e9f4ac8435c32b1a39653"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/SourceStampCertificateLineage.java",
+      "bytes": 10830,
+      "sha256": "be67be77233edb03433dcc5f7eb3c11bb4a5e27428482f4f22743595d37251e5"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/SourceStampConstants.java",
+      "bytes": 1505,
+      "sha256": "c455d9ce0b173752efda1d51d9c5887ba8e7a324fcd35e062d95a60e3981934d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/SourceStampVerifier.java",
+      "bytes": 17373,
+      "sha256": "486004bf954a687b24b5306d390b345dbe3ae4fbbdc7e484af324a863fb03612"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/V1SourceStampSigner.java",
+      "bytes": 4676,
+      "sha256": "9619c0f205423b24a0e4ede2cc09ef15e5dc70244bdc2d6c19260c9f08f73b69"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/V1SourceStampVerifier.java",
+      "bytes": 6175,
+      "sha256": "79d8bd513ffade6858281808169518f447029518f2195f1e4ed43ddbfb12b122"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/V2SourceStampSigner.java",
+      "bytes": 13223,
+      "sha256": "61ebb229fb4c4dbc520239e7b10c09c1655d30e6a99e73e116706d1e521574e8"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/stamp/V2SourceStampVerifier.java",
+      "bytes": 7080,
+      "sha256": "570b6fec3544e09b9c1e0491671fe9ee47ecd49ab33c5d4e2959ed634573ff39"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v1/DigestAlgorithm.java",
+      "bytes": 2349,
+      "sha256": "1cf9c38d324fd95c28ac51e5d7e89dc8514f22976dd77a5aa7fd82ee14eda595"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v1/V1SchemeConstants.java",
+      "bytes": 1018,
+      "sha256": "af65dde5421ec6ad9aef6d681f7b6b9bdf6228c0627b910387baffba3fb48bbb"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v1/V1SchemeSigner.java",
+      "bytes": 26628,
+      "sha256": "9494429283c06a1bbfa14f5fa9e1c4317ff7d48b7c242fa6f04e877e5d82167b"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v1/V1SchemeVerifier.java",
+      "bytes": 72210,
+      "sha256": "7a2a66da47d5db8223fb0f0fe464855825bc5b583e35e94420f45949d366730c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v2/V2SchemeConstants.java",
+      "bytes": 958,
+      "sha256": "8ae1200f1c5eb57d3bd3cc510daa60a3672ded53dc24224bc42437220e4adc18"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v2/V2SchemeSigner.java",
+      "bytes": 16241,
+      "sha256": "5d0b1fc3b9d25978a121e707f1f35d8f5c47bc7d11507f1602429a7449fec124"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v2/V2SchemeVerifier.java",
+      "bytes": 22185,
+      "sha256": "c33606383a44f77189144acbefc777f53b42d48901f5c3cfae36b9ff91bc5799"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v3/V3SchemeConstants.java",
+      "bytes": 5575,
+      "sha256": "e631164f4e682d50464461df43d674fae69437f5edc1e7ad87f6b8166a00db37"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v3/V3SchemeSigner.java",
+      "bytes": 28179,
+      "sha256": "2e593e69cfeed4bc625e9bce7578d7d8fbf902af8a60c468d417ac17b5ccb62e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v3/V3SchemeVerifier.java",
+      "bytes": 47949,
+      "sha256": "ebbbe67189e0083c1403e766e0fc7d74682464e4c6e25859ff40d520d9c96173"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v3/V3SigningCertificateLineage.java",
+      "bytes": 14667,
+      "sha256": "061bd67bfdff882e09929ad8234342a526c9acb8772e2080489a926d64d84364"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v4/V4SchemeSigner.java",
+      "bytes": 19618,
+      "sha256": "e6e992b24bf7d41a05e37287f8b15759fb64d1d0e8f30327625e4c15b8e2eea7"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v4/V4SchemeVerifier.java",
+      "bytes": 11283,
+      "sha256": "e08e5e4e18c747472e17cc97eb8f43d694fc93e3083cd83cd7f70f41258884cb"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/apk/v4/V4Signature.java",
+      "bytes": 12501,
+      "sha256": "8ce6e76848630722fd62fb3649c5e06371c52dd2ce65fdeccd3132dfb8bcd4f8"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1BerParser.java",
+      "bytes": 29304,
+      "sha256": "63caf059f20aa4c9041d2fa664fbf560cd47d44bfb67cd8c955d6b5b0ce33804"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1Class.java",
+      "bytes": 950,
+      "sha256": "1082b5c1d9757c9343a6fdf1beb633b9ddcb5f40ecb9d337fb4148e06b1de454"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1DecodingException.java",
+      "bytes": 1046,
+      "sha256": "2be59e499976cc60d4f6f1698e95347c916d75445b1ab9d5e1c58a73a57391f3"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1DerEncoder.java",
+      "bytes": 24643,
+      "sha256": "172fc46bdb5f9008b0bce69251b292d0b8b46122a98c106b678c70d2a81c912c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1EncodingException.java",
+      "bytes": 1029,
+      "sha256": "dbb952050e4040fd2d92e5f6035c62d34e3317a61d56f12d498639798ab83736"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1Field.java",
+      "bytes": 1632,
+      "sha256": "2b163c7cee78c70d5f8815ba24987f19e8417e5dae3f54c6b6e988346cc79535"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1OpaqueObject.java",
+      "bytes": 1083,
+      "sha256": "918ba8b333e3a8ab6aa11b906e46147f90e92f57bba577ce076af3229842d8ec"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1TagClass.java",
+      "bytes": 914,
+      "sha256": "f5b3b38cc9f3906354afd0e9022b6a231117d3565495090da74a180fff59f722"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1Tagging.java",
+      "bytes": 732,
+      "sha256": "fb524fdb73e230629256a5efe401e93ffc1c218d31f6d4620475620dcbca8813"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/Asn1Type.java",
+      "bytes": 1032,
+      "sha256": "a735c6a9cead382fe03619d304e43bdb6c93c45fc5f6f0f35c82c81aef9d577e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/BerDataValue.java",
+      "bytes": 3330,
+      "sha256": "3228f09e168c699cd799750819094cd5d2f83189f23afce4fbc1fbf8d6a7ece1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/BerDataValueFormatException.java",
+      "bytes": 1100,
+      "sha256": "77d50ed1bdb0fb5296b0fa5dbc2264ee114bb00f32bd9a3c77552d3886300436"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/BerDataValueReader.java",
+      "bytes": 1304,
+      "sha256": "42cd2ba993225d1d10294a828a0159ad333a99ccac1affe80688df545dc03910"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/BerEncoding.java",
+      "bytes": 6905,
+      "sha256": "22a24fefae925754321031016c710de08534945382658c35bf9f874c0a42c628"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/ByteBufferBerDataValueReader.java",
+      "bytes": 8200,
+      "sha256": "eaeefd8ec7ccec918ec5c2011ead079375e8bcbd138898ea472c4abe32abf2bd"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/asn1/ber/InputStreamBerDataValueReader.java",
+      "bytes": 11370,
+      "sha256": "05cc7870f941030095b3959ca821a1d163a2b688cbcb5fa60191bfe4d1bb22c1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/jar/ManifestParser.java",
+      "bytes": 11584,
+      "sha256": "62fdd8ffc9004dd55da4a97044bc0365727d59f156111c0881f5a86516726044"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/jar/ManifestWriter.java",
+      "bytes": 4829,
+      "sha256": "a605b9f88fae97dacbca5a8db37312eedd7b95daf4d4834dc47caf502df2b03c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/jar/SignatureFileWriter.java",
+      "bytes": 2437,
+      "sha256": "be1bc1379ad5cdc21eca9b5e9179a6a156693ada2603b009626876ece7e09dc1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/oid/OidConstants.java",
+      "bytes": 21273,
+      "sha256": "8642557f97169743fba2e9d1da9a7383adb2d1aa5a2f1e4864789c20b3b0823c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/AlgorithmIdentifier.java",
+      "bytes": 7632,
+      "sha256": "4e22bc3c0a725009605fd35d28533d7317903f9a44f0f1ef03235ee3437493c3"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/Attribute.java",
+      "bytes": 1213,
+      "sha256": "1784d0742cfbf95caea0f3c22940617febbc1118498e316ef3d8c299860803de"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/ContentInfo.java",
+      "bytes": 1285,
+      "sha256": "1fb4af6d9f7b27d38a7f66a6c8a5d2f4e2078fddd9bcd9ce6f7d65ec3ecc91f7"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/EncapsulatedContentInfo.java",
+      "bytes": 1494,
+      "sha256": "f5d9714187bc12f274b81ccfb66c24a96ac6076252458eb527b7f4f3cffa2c7a"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/IssuerAndSerialNumber.java",
+      "bytes": 1475,
+      "sha256": "96e182962adb633f81fcf5f1dfe7b3a10354ca66b925e7ab02b451d88dfc0db5"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/Pkcs7Constants.java",
+      "bytes": 1081,
+      "sha256": "e9bc5463aea8170e4e7dfe503a6bb736ca15958ea8ecddcaa2d53f596cf6a175"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/Pkcs7DecodingException.java",
+      "bytes": 1053,
+      "sha256": "175c28446f89188d836c8858d63cdc2f1462daf6507f5dfc96190a0cdcf8e97b"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/SignedData.java",
+      "bytes": 1899,
+      "sha256": "027c5e322352961f2252cf75e95bbabe8489b68e7465e5fbfb1f0b96f53e4ad7"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/SignerIdentifier.java",
+      "bytes": 1449,
+      "sha256": "99f0f6de0d73bcacc1e3fefb2976509fdaf744ff0908c43cad2d7561df049777"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/pkcs7/SignerInfo.java",
+      "bytes": 1975,
+      "sha256": "7e008eeafbb855528b15e17a50494f847534a7d7458dfb02aadf474cdd72dea9"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/AndroidSdkVersion.java",
+      "bytes": 2275,
+      "sha256": "b7dfd4070c1fcda98914cb6c2c76295e883a333d893a23ea009b8f525742f1d1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ByteArrayDataSink.java",
+      "bytes": 8728,
+      "sha256": "7c1ef200b984ca6cfbc33f749c99bf0c973ee7c2fedad1dc46dd321e3d5f42cc"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ByteBufferDataSource.java",
+      "bytes": 4518,
+      "sha256": "30028c9e5e89cf3347f777b4f96204c76295c1295100c4febee33973ad73e85d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ByteBufferSink.java",
+      "bytes": 1817,
+      "sha256": "9d850729a71176b3eba9663453401243fa112d9f6e1d0d2ec9384a24f2d3cba8"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ByteBufferUtils.java",
+      "bytes": 1089,
+      "sha256": "09011fd5cb33e32e97dd0944fc8740155f23c5eaac11e40b174727396ed8dd29"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ByteStreams.java",
+      "bytes": 1325,
+      "sha256": "6a1cecb172c5790ea2ba4d9027406c698ed4c3aeb788fac7b6cd46a2077058c6"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/ChainedDataSource.java",
+      "bytes": 5230,
+      "sha256": "29f23c6c48a165321bb65e42af108810ad1658ead8ebaf57b5cf89c4e0e2221e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/DelegatingX509Certificate.java",
+      "bytes": 6081,
+      "sha256": "09843d70a6663d0305077e8edc7898d255fa54bb5dc6858e3c706af5b704a35d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/FileChannelDataSource.java",
+      "bytes": 6731,
+      "sha256": "36e1b44c11ae431ba983f08a815aa2a180b1381585364cf7baffc7052db4e9e9"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/GuaranteedEncodedFormX509Certificate.java",
+      "bytes": 2156,
+      "sha256": "0d864f731d82abc31e5860ed48a33602c9d28f983d6ead22cc4af251d0c49177"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/InclusiveIntRange.java",
+      "bytes": 2653,
+      "sha256": "d0fe2b0691cd3ec549e54dd5f82dc9d7a2c7ce096fabc9de056652ccfe6697d4"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/MessageDigestSink.java",
+      "bytes": 1745,
+      "sha256": "aea3349e83462a55ee70959536b2a0364885c96f3396b4aa8fd64bacd83fff7b"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/OutputStreamDataSink.java",
+      "bytes": 2374,
+      "sha256": "38ded5d15676e437093a4fd0d424fcede7498930297d5525e909ae150767848e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/Pair.java",
+      "bytes": 2158,
+      "sha256": "97d40e070512338f3c64f1845b7808214a74bf8a979c133a2e195ffa04ad4cc5"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/RandomAccessFileDataSink.java",
+      "bytes": 3319,
+      "sha256": "938c2436119ba5a7130599099ca71e627ffe85e960ffda620f949e9571c62986"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/TeeDataSink.java",
+      "bytes": 1528,
+      "sha256": "c26d0466d0fb925f4c1e684c32033292e9a65b1038f3ed275f8f900a475956a6"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/VerityTreeBuilder.java",
+      "bytes": 12660,
+      "sha256": "3ba619e3b7bf9b5b35f340376a7eea4cc8d3b6d49395a239bc9537c8b5f8ee89"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/util/X509CertificateUtils.java",
+      "bytes": 13736,
+      "sha256": "5058dfd8c4c169708b44db3b34571d5828c5709635e97c679e6cd407650c115a"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/AttributeTypeAndValue.java",
+      "bytes": 1194,
+      "sha256": "d361c38c9efe2435dc20406ef50414e39a20f506c227af4985773dd18d468308"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/Certificate.java",
+      "bytes": 4489,
+      "sha256": "d79db9d30f8b04719ccc85c2681de05eb7916a3f7161b00ac471cdd3f9af480f"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/Extension.java",
+      "bytes": 1264,
+      "sha256": "e6f37e0296e3709fcfc9f3c7d1f2a4cbb13cd6edf3c1f790e1b05c862da36e10"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/Name.java",
+      "bytes": 1140,
+      "sha256": "dcb974f486a01e6e004a5ed73cfac20878c6fc97487d3732878079648716403a"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/RSAPublicKey.java",
+      "bytes": 1144,
+      "sha256": "87b0e99258a32e70c92d00a3e55c257857045feaa94b9ee4e92c8a69c682ea26"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/RelativeDistinguishedName.java",
+      "bytes": 1105,
+      "sha256": "b42d929bf3d93b7254a79985b118038f67fbae4bbc8f47635c229a14ed6f4785"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/SubjectPublicKeyInfo.java",
+      "bytes": 1248,
+      "sha256": "159758790002851c5e7ad5a814885500f2c7efba156bf6c666c927afa7351e13"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/TBSCertificate.java",
+      "bytes": 2455,
+      "sha256": "5c3559797382152856523ea810be596e5a8ad186562e8fef889e7d3271279d8c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/Time.java",
+      "bytes": 1078,
+      "sha256": "d2d938eb86388cb53704054b7eb6864cdb87a918ef0b123bc59535e61d5056e1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/x509/Validity.java",
+      "bytes": 1089,
+      "sha256": "ac5102eacc5c871d4c70a79df171a95743d19c70280fe638f189f013c4e4b4d2"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/zip/CentralDirectoryRecord.java",
+      "bytes": 17300,
+      "sha256": "da36ce036682e22f10c90239c1f4f1219446d5719c26ccb06ae30d762fb92061"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/zip/EocdRecord.java",
+      "bytes": 10839,
+      "sha256": "b2fb89c8dbd9bdd5d45e9ac90e846777fb31b5e23b9dc5ae1bac7197f8f533e1"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/zip/LocalFileRecord.java",
+      "bytes": 26255,
+      "sha256": "b24ed0dba8c7591b4ccc338bd9b32de06751dc07047c9cd5f37d3e078580f225"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/internal/zip/ZipUtils.java",
+      "bytes": 35860,
+      "sha256": "3b35e3b9e68c23925d10b1d98242339e1f32e132f1f160cfd02f091cfdf3b5f2"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/KmsException.java",
+      "bytes": 1324,
+      "sha256": "4576a1657560d9d511503dd87d307b1cd463f0dad06b80044549706d3093f94c"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/KmsSignerEngineProvider.java",
+      "bytes": 1126,
+      "sha256": "0b357fd09e3b1760348ebc25f5ecc2c38f1182ab77382742028702a255d94094"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/KmsType.java",
+      "bytes": 812,
+      "sha256": "3ffd3d31126b5583ddf9492e29a9a14850d6b78db014357ae0481325071fb91d"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/aws/AwsSignerEngine.java",
+      "bytes": 3045,
+      "sha256": "27d3a7abaa6b6454fc4f9c1f78a1de707f40be63d722813355add103ee00ef8e"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/aws/AwsSignerEngineProvider.java",
+      "bytes": 1316,
+      "sha256": "a700da18926509e17abf7ae99332965c462ec456ace5c8433b6c6d09b543ced6"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/gcp/GcpSignerEngine.java",
+      "bytes": 2309,
+      "sha256": "7432e98ce9133d117f154935307c9015ad70dd6377d45ff3f592f72e680d3573"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/kms/gcp/GcpSignerEngineProvider.java",
+      "bytes": 1293,
+      "sha256": "da02418b12c0238808d6524002b905efa1faf80f724fd813701f6f2d2e6b85ea"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/DataSink.java",
+      "bytes": 1580,
+      "sha256": "aa0dc1c3641f6421f26cd8c9a2649648670385992376773eea7d230daa86774b"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/DataSinks.java",
+      "bytes": 2608,
+      "sha256": "574f29cae982fa9325bb196e59b7e23575caa7b884ba456cbdaef7487204d716"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/DataSource.java",
+      "bytes": 5115,
+      "sha256": "ef2e9d203b515e7aa113f88bcc6033139f3180b42f6a41ff7223cb06659cdefd"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/DataSources.java",
+      "bytes": 2984,
+      "sha256": "44f1c676792f32a3362766622fe2a0e0d195293e985cbe68a8ba9f29c12b7245"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/ReadableDataSink.java",
+      "bytes": 890,
+      "sha256": "b3c39ae4ad5d681f8ea3ee5ba2549c4762c526e5607f1f2505b4464eebeab320"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/RunnablesExecutor.java",
+      "bytes": 2188,
+      "sha256": "b8460eb545b388fd4e211ba07c2ed9674d20aafca108685a2b3ebbe39addc002"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/util/RunnablesProvider.java",
+      "bytes": 725,
+      "sha256": "1694bc321636e268729af4e3f26b23dbfb891182c945af75270b6bda6860d1a8"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/zip/ZipFormatException.java",
+      "bytes": 1003,
+      "sha256": "83b78c9f7cb9e4f369f79802860d4ab06778d84488734843b83449865a551295"
+    },
+    {
+      "path": "src/main/java/com/android/apksig/zip/ZipSections.java",
+      "bytes": 2878,
+      "sha256": "b9ed38969b90d798d142ad0bbb71ba210a0bd404cb843983b14fac21bbf20df9"
+    }
+  ],
+  "source_file_count": 130,
+  "source_bytes": 1465509,
+  "modifications": "None. Source and license bytes preserved exactly as retrieved. No compilation or runtime verification is claimed by this manifest."
+}

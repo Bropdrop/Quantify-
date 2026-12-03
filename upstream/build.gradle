@@ -1,0 +1,10 @@
+plugins { id 'java-library' }
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+sourceSets.main.java {
+    srcDirs = [rootProject.layout.buildDirectory.dir('upstream/src/main/java')]
+    exclude 'com/android/apksig/kms/aws/**', 'com/android/apksig/kms/gcp/**'
+}
+tasks.named('compileJava') { dependsOn rootProject.tasks.named('prepareUpstream') }
