@@ -60,6 +60,10 @@ The final command requires an Android 14+ device/emulator. Inspected test-fixtur
 APKs are read as data, never installed. The development APK is
 `app/build/outputs/apk/debug/app-debug.apk`; it is not production-signed.
 
+A successful [Actions run](https://github.com/Bropdrop/Quantify-/actions) publishes
+`quantify-experimental-debug-apk`, containing the test APK and its SHA-256 checksum.
+The [validation record](docs/VALIDATION.md) links the first tested build and evidence.
+
 ```sh
 cli/build/install/cli/bin/cli selected.apk
 cli/build/install/cli/bin/cli selected.apk EXPECTED_CLASSICAL_CERT_SHA256 EXPECTED_PQ_CERT_SHA256
