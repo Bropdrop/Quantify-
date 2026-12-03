@@ -47,7 +47,7 @@ The full-file fingerprint does not imply every signing-block record is signed.
 ## Build and run
 
 Requirements: a full JDK 21, Python 3.9+, `patch`, and network access to resolve
-pinned dependencies. Android builds additionally need platform 37 and build-tools
+pinned dependencies. Android builds additionally need platform `android-37.0` and build-tools
 37.0.0. Gradle and the cryptographic artifact have recorded SHA-256 checks.
 
 ```sh
